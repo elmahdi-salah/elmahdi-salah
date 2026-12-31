@@ -18,9 +18,9 @@ Mes centres d'intérêt : les données, les systèmes et les réseaux. Ma format
 
 ## Stages
 
-- **Bureau d'études, environnement nucléaire (2026)** : automatisation et supervision d'une station de transfert d'eau, validées en simulation, sans essai sur site.
+- **Stage en Bureau d'études, environnement nucléaire (2026)** : automatisation et supervision d'une station de transfert d'eau, validées en simulation.
 - **Station de pompage (2023)** : schémas électriques sous EPLAN, programmation d'un S7-300 et écrans de supervision.
-- **Station d'eau potable (2022)** : développement et test d'une supervision Topkapi, avec scripts VBScript.
+- **Station d'eau potable (2022)** : programmation d'un automate Sofrel S550, développement et test d'une supervision Topkapi, avec scripts VBScript.
 - **Industrie pharmaceutique (2021)** : migration de programmes Ladder de Schneider Modicon vers Siemens S7-300, vérifiée en simulation.
 - **Chaîne de production de biscuits (2020)** : automatisation de la chaîne et application de supervision, réalisées en simulation.
 
